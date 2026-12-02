@@ -3,9 +3,16 @@ numpy
 scipy
 matplotlib
 control
-casadi
+scaly[solvers,toolchain]==0.1.1
 mpt4py==0.1.7
 jupyter
 ipympl
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2,<3
+piqp>=0.8.0
+cvxpy
+foxglove-sdk
+mcap
+pytest
 --find-links https://github.com/PREDICT-EPFL/MPC-Course-EPFL/releases/expanded_assets/mpt4py_wheels
 --find-links https://github.com/PREDICT-EPFL/MPC-Course-EPFL/releases/expanded_assets/pycddlib_wheels
